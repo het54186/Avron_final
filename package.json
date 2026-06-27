@@ -1,0 +1,4 @@
+# Example Vite envs for local development.
+# Copy to .env.local and replace placeholders with real values.
+VITE_SUPABASE_URL=https://<your-project-ref>.supabase.co
+VITE_SUPABASE_ANON_KEY=<your_anon_key_here>
